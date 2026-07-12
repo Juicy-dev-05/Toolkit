@@ -1,0 +1,10 @@
+{
+  "name": "Toolkit",
+  "version": "0.1.0",
+  "platform": "linux-first",
+  "mode": "offline-local",
+  "backend": {
+    "host": "127.0.0.1",
+    "port": 8787
+  }
+}
